@@ -114,7 +114,6 @@ This project also helps beginners understand how conditional statements and logi
 
 **Atharv Holkar*
 
-C++ Beginner Developer
 
 ## ⭐ Support
 
