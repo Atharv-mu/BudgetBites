@@ -112,7 +112,7 @@ This project also helps beginners understand how conditional statements and logi
 
 ## 👨‍💻 Author
 
-**Your Name**
+**Atharv Holkar*
 
 C++ Beginner Developer
 
