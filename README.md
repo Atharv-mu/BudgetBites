@@ -120,6 +120,3 @@ C++ Beginner Developer
 
 If you like this project, don't forget to give this repository a ⭐ Star!
 
----
-
-**BudgetBites – Good Food, Smart Budget! 🍕💰**
