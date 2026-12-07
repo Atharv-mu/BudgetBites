@@ -8,7 +8,7 @@ BudgetBites is a beginner-friendly C++ project that helps users find suitable fo
 
 The user enters their budget, and the program suggests places that fit within the specified budget range.
 
-This project is developed using basic C++ programming concepts, especially conditional statements (`if, else-if, else`).
+This project is developed using basic C++ programming concepts, especially conditional statements (`if-else-if-else`).
 
 ## ✨ Features
 
